@@ -678,6 +678,38 @@ img.syncable-border {
   height: 40px;
 }
 
+.syncable-band {
+  position: relative;
+}
+
+.syncable-ship {
+  position: absolute;
+  bottom: 100%;
+  width: 120px;
+  height: auto;
+  z-index: 5;
+  cursor: pointer;
+  transform-origin: center center;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.syncable-ship-1 {
+  aspect-ratio: 241 / 161;
+}
+
+.syncable-ship-2 {
+  aspect-ratio: 205 / 150;
+}
+
+.syncable-ship-3 {
+  aspect-ratio: 205 / 161;
+}
+
+.syncable-ship.is-away {
+  z-index: 20;
+}
+
 .syncable-img {
   text-align: center;
   padding-top: 40px;
