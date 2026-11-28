@@ -129,9 +129,12 @@ $nNumberOfComments = 5;
 				<div class="more-info">
 					SYNCABLE
 				</div>
+				<div class="more-info-subtext">
+					Music for sync licensing
+				</div>
 				<div class="cds-cover">
 					<figure class="dynamic-width">
-						<img src="<?php echo IMG_DIR ?>/CDs.png">
+						<img src="<?php echo IMG_DIR ?>/syncable.png">
 					</figure>
 					<div class="center-contents">
 						<a href="<?php echo $ROOT ?>/Syncable.php">

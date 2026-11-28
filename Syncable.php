@@ -105,7 +105,7 @@ include_once(INCLUDE_DIR . "/Head.php");
 				<div class="syncable-title">
 					Drive Myself Insane
 				</div>
-				<div class="syncable-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</div>
+				<div class="syncable-text">Bang on your grandma's piano until it halluciantes</div>
 			</div>
 			<div class="col-xs-12 col-md-4">
 				<h3 class="syncable-stream">INSTRUMENTAL</h3>
@@ -188,7 +188,7 @@ include_once(INCLUDE_DIR . "/Head.php");
 				<div class="syncable-title">
 					You're So Cute
 				</div>
-				<div class="syncable-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</div>
+				<div class="syncable-text">What if there was a 1970s game show for serial killers?</div>
 			</div>
 			<div class="col-xs-12 col-md-4">
 				<h3 class="syncable-stream">INSTRUMENTAL</h3>

@@ -61,16 +61,16 @@ include_once(INCLUDE_DIR . "/Head.php");
 					<img src="<?php echo IMG_DIR ?>/alt-story-top.png">
 				</div>
 				<div class="row alt-home-story">
-					<div class="col-xs-12 col-md-2">
-						<div class="cd-cover">
+					<div class="col-xs-12 col-md-4">
+						<div class="syncable-img">
 							<figure class="dynamic-width">
-								<img src="<?php echo IMG_DIR ?>/TestingTheWatersCover.png">
+								<img src="<?php echo IMG_DIR ?>/syncable.png">
 							</figure>
 						</div>
 					</div>
-					<div class="col-xs-12 col-md-10">
+					<div class="col-xs-12 col-md-8">
 						<div class="blurb">
-							<h3>NEW ALBUM! <i>TESTING THE WATERS</i></h3>
+							<h3>SYNCABLE</h3>
 							<p>The musical journey continues. I've completed another experiment "Testing the Waters".
 								It's a colleciton of
 								about 10 songs, each one an excuse to try some new technique, equipment or hare-brained
@@ -78,6 +78,11 @@ include_once(INCLUDE_DIR . "/Head.php");
 							</p>
 							<p>As always it's... um... rangy. And a bit weird
 							</p>
+						</div>
+						<div class="center-contents">
+							<a href="<?php echo $ROOT ?>/Syncable.php">
+								<div class="button purchase-button">EXPLORE</div>
+							</a>
 						</div>
 					</div>
 				</div>
