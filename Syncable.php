@@ -46,7 +46,8 @@ include_once(INCLUDE_DIR . "/Head.php");
 		<div class="row alt-story-border">
 			<img src="<?php echo IMG_DIR ?>/alt-story-top.png" class="syncable-border">
 		</div>
-		<div class="row alt-home-story">
+		<div class="row alt-home-story syncable-band">
+			<img src="<?php echo IMG_DIR ?>/ship1.png" class="syncable-ship syncable-ship-1" alt="Ship" draggable="false">
 			<div class="col-xs-12 col-md-4">
 				<div class="syncable-title">
 					Immortality
@@ -100,7 +101,8 @@ include_once(INCLUDE_DIR . "/Head.php");
 		<div class="row alt-story-border">
 			<img src="<?php echo IMG_DIR ?>/alt-story-top2.png" class="syncable-border">
 		</div>
-		<div class="row alt-home-story2">
+		<div class="row alt-home-story2 syncable-band">
+			<img src="<?php echo IMG_DIR ?>/ship2.png" class="syncable-ship syncable-ship-2" alt="Ship" draggable="false">
 			<div class="col-xs-12 col-md-4">
 				<div class="syncable-title">
 					Drive Myself Insane
@@ -156,7 +158,8 @@ include_once(INCLUDE_DIR . "/Head.php");
 		<div class="row alt-story-border">
 			<img src="<?php echo IMG_DIR ?>/alt-story-top3.png" class="syncable-border">
 		</div>
-		<div class="row alt-home-story3">
+		<div class="row alt-home-story3 syncable-band">
+			<img src="<?php echo IMG_DIR ?>/ship3.png" class="syncable-ship syncable-ship-3" alt="Ship" draggable="false">
 			<div class="col-xs-12 col-md-4">
 				<div class="syncable-title">
 					The Loop
@@ -214,6 +217,7 @@ include_once(INCLUDE_DIR . "/Head.php");
 		</div>
 	</div>
 	</div>
+	<script src="<?php echo JS_DIR; ?>/syncable-ships.js"></script>
 </body>
 
 </html>
