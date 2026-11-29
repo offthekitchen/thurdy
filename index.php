@@ -130,11 +130,11 @@ $nNumberOfComments = 5;
 					SYNCABLE
 				</div>
 				<div class="more-info-subtext">
-					Music for sync licensing
+					Odd original songs for film, TV, and sync
 				</div>
 				<div class="cds-cover">
 					<figure class="dynamic-width">
-						<img src="<?php echo IMG_DIR ?>/syncable.png">
+						<img src="<?php echo IMG_DIR ?>/syncable.png" alt="Odd original songs for film, TV, and sync">
 					</figure>
 					<div class="center-contents">
 						<a href="<?php echo $ROOT ?>/Syncable.php">
