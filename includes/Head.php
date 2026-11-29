@@ -7,6 +7,7 @@ if(empty($fb_image))
 	$fb_image = "fb_thurdy_home.jpg";
 }
 
+$bPageSetDescription = !empty($sPageDescription);
 if(empty($sPageDescription))
 {
 	$sPageDescription = "Acousticlectic Genrephobic Experimentaotic Sound";
@@ -17,6 +18,19 @@ if(empty($sPageTitle))
 {
 	$sPageTitle = "Thurdy";
 }
+
+if(empty($sDocumentTitle))
+{
+	$sBrowserTitle = "THURDY- " . $sPageTitle;
+	$sSocialTitle = "Thurdy - " . $sPageTitle;
+}
+else
+{
+	$sBrowserTitle = $sDocumentTitle;
+	$sSocialTitle = $sDocumentTitle;
+}
+
+$sMetaDescription = $bPageSetDescription ? $sPageDescription : ("Thurdy - " . $sPageTitle);
 
 
 if(empty($sPageName))
@@ -34,9 +48,9 @@ $robotsEsc = htmlspecialchars($robotsContent, ENT_QUOTES, "UTF-8");
 <head>
 <META http-equiv=Content-Type content="text/html; charset=utf-8">
 <!--SEO Meta Data-->
-<meta name="keywords" content="Thurdy, 30, Weird, Music, Experimental, Art <?php echo $sPageTitle; ?>">
-<meta name="description" content="Thurdy - <?php echo $sPageTitle; ?>">
-<meta name="title" content="Thurdy - <?php echo $sPageTitle; ?>" />
+<meta name="keywords" content="Thurdy, 30, Weird, Music, Experimental, Art <?php echo htmlspecialchars($sPageTitle, ENT_QUOTES, "UTF-8"); ?>">
+<meta name="description" content="<?php echo htmlspecialchars($sMetaDescription, ENT_QUOTES, "UTF-8"); ?>">
+<meta name="title" content="<?php echo htmlspecialchars($sSocialTitle, ENT_QUOTES, "UTF-8"); ?>" />
 <meta name="author" content="Thurdy" />
 <meta name="copyright" content="Thurdy" />
 <meta name="robots" content="<?php echo $robotsEsc; ?>">
@@ -47,10 +61,16 @@ $robotsEsc = htmlspecialchars($robotsContent, ENT_QUOTES, "UTF-8");
 <meta property="og:image" content="https://www.thurdy.com/images/<?php echo $fb_image; ?>" />
 <meta property="og:width" content="1200" />
 <meta property="og:height" content="630" />
-<meta property="og:description" content="<?php echo $sPageDescription; ?>" />
-<meta property="og:title" content="Thurdy - <?php echo $sPageTitle; ?>" />
-<meta property="og:site_name" content="Travel Bugs Music" />
+<meta property="og:description" content="<?php echo htmlspecialchars($sPageDescription, ENT_QUOTES, "UTF-8"); ?>" />
+<meta property="og:title" content="<?php echo htmlspecialchars($sSocialTitle, ENT_QUOTES, "UTF-8"); ?>" />
+<meta property="og:site_name" content="Thurdy" />
 <meta property="og:url" content="https://<?php echo $_SERVER["SERVER_NAME"].$_SERVER["REQUEST_URI"]; ?>" />
+<?php if (!empty($sCanonicalUrl)) { ?>
+<link rel="canonical" href="<?php echo htmlspecialchars($sCanonicalUrl, ENT_QUOTES, "UTF-8"); ?>">
+<?php } ?>
+<?php if (!empty($sStructuredData)) { ?>
+<script type="application/ld+json"><?php echo $sStructuredData; ?></script>
+<?php } ?>
 
 <link rel="apple-touch-icon" href="touch-icon-iphone.png">
 <link rel="apple-touch-icon" sizes="152x152" href="touch-icon-ipad.png">
@@ -78,7 +98,7 @@ $robotsEsc = htmlspecialchars($robotsContent, ENT_QUOTES, "UTF-8");
 
 <link rel="stylesheet" href="<?php echo CSS_DIR; ?>/thurdy.css">
 
-<title>THURDY- <?php echo $sPageTitle; ?></title>
+<title><?php echo htmlspecialchars($sBrowserTitle, ENT_QUOTES, "UTF-8"); ?></title>
 <!-- Adds HTML5 element support for browsers older than IE9 -->
 <!--[if lt IE 9]>
 	<script src="http://html5shim.googlecode.com/svn/trunk/html5.js"></script>
