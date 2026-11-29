@@ -10,3 +10,7 @@ deploy/deploy.config.ps1
 classes
 phpinfo.php
 .cursor
+images/Illustrator Files
+*.docx
+Syncable-web-page-protoype.png
+images/Sync Logo.fla
