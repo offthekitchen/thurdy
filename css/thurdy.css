@@ -1167,6 +1167,10 @@ form#Thurdy {
   blockquote p {
     color: white;
   }
+
+  .container .home-story .syncable-title {
+    color: white;
+  }
 }
 /* Bootstrap XS Styles */
 @media only screen and (max-width: 766px) {
@@ -1276,10 +1280,9 @@ form#Thurdy {
     color: white;
   }
 
-    .syncable-img {
+  .syncable-img {
     padding-top: 0px;
   }
-  
 }
 /* Special Media point dfor nav items */
 @media only screen and (max-width: 603px) {
