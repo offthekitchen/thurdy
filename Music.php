@@ -64,7 +64,7 @@ include_once(INCLUDE_DIR . "/Head.php");
 					<div class="col-xs-12 col-md-4">
 						<div class="syncable-img">
 							<figure class="dynamic-width">
-								<img src="<?php echo IMG_DIR ?>/syncable.png">
+								<img src="<?php echo IMG_DIR ?>/syncable.png" alt="Odd original songs for film, TV, and sync">
 							</figure>
 						</div>
 					</div>
@@ -74,6 +74,8 @@ include_once(INCLUDE_DIR . "/Head.php");
 							<p>Wanna make your film, TV or video project stand out with some original music that's unique, odd or even downright weird? 
 							</p>
 							<p>Check out my "syncable" music! 
+							</p>
+							<p>For music supervisors and indie filmmakers who are tired of hearing the same library tracks. Instrumentals and full versions, licensed directly.
 							</p>
 						</div>
 						<div class="center-contents">

@@ -32,6 +32,9 @@
 				artificial intelligence (AI) or machine learning models without express prior written permission.
 			</p>
 			<p class="footer-copyright-link">
+				<a href="<?php echo $ROOT; ?>/Syncable.php">Sync licensing</a>
+			</p>
+			<p class="footer-copyright-link">
 				<a href="<?php echo $ROOT; ?>/copyright.php">Copyright</a>
 			</p>
 		</div>
