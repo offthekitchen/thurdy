@@ -71,12 +71,9 @@ include_once(INCLUDE_DIR . "/Head.php");
 					<div class="col-xs-12 col-md-8">
 						<div class="blurb">
 							<h3>SYNCABLE</h3>
-							<p>The musical journey continues. I've completed another experiment "Testing the Waters".
-								It's a colleciton of
-								about 10 songs, each one an excuse to try some new technique, equipment or hare-brained
-								idea.
+							<p>Wanna make your film, TV or video project stand out with some original music that's unique, odd or even downright weird? 
 							</p>
-							<p>As always it's... um... rangy. And a bit weird
+							<p>Check out my "syncable" music! 
 							</p>
 						</div>
 						<div class="center-contents">

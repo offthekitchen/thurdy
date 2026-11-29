@@ -13,6 +13,10 @@ $tracks = array(
 	'the-loop-full' => 'The Loop - Full.mp3',
 	'youre-so-cute-instrumental' => 'Youre So Cute - Instrumental.mp3',
 	'youre-so-cute-full' => 'Youre So Cute - Full.mp3',
+	'no-good-man-instrumental' => 'No Good Man - Instrumental.mp3',
+	'no-good-man-full' => 'No Good Man - Full.mp3',
+	'testing-the-waters-instrumental' => 'Testing the Waters - Instrumental.mp3',
+	'testing-the-waters-full' => 'Testing the Waters - Full.mp3',
 );
 
 $trackId = isset($_GET['track']) ? (string) $_GET['track'] : '';
