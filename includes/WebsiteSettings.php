@@ -30,6 +30,7 @@
     define("DEFAULT_SONG_ID",139);
     define("SINGLES_CD_ID",0);
     define("THURDY_ARTIST_ID",3);
+    define("ODDITIES_PRODUCT_ID",44);
     define("DEFAULT_PAGE_TITLE","Music in the Wild"); 
     define("DEFAULT_PAGE_LOGO","headerLogo.png"); 
     

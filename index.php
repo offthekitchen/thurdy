@@ -17,6 +17,8 @@ include(INCLUDE_DIR . "/commonFunctions.php");
 
 include_once(DATALAYER_DIR . "/ThurdyDrop.php");
 include_once(DATALAYER_DIR . "/ThurdyDropRepository.php");
+include_once(DATALAYER_DIR . "/Review.php");
+include_once(DATALAYER_DIR . "/ReviewRepository.php");
 
 $drops = (new \Datalayer\ThurdyDropRepository())->find();
 $oShowcasedDrop = null;
@@ -72,15 +74,36 @@ $nNumberOfComments = 5;
 			</div>
 			<div class="col-xs-12 col-md-10">
 				<div class="blurb">
-					<h3>READ</h3>
-					<blockquote class="review">
-						<p>Oddities takes the reader and hurtles them into a mind-boggling vortex of dark delights.</p>
-						<cite>
-							<a href="https://www.roseauburn.com/post/oddities" target="_blank">Rose Auburn Writing &
-								Reviews</a>
-							<!-- <a href="./RoseAuburnReview.php" target="_blank">Rose Auburn Writing & Reviews</a> -->
-						</cite>
-					</blockquote>
+					<div class="new-cd-title">READ</div>
+					<?php
+					$odditiesReviews = (new \Datalayer\ReviewRepository())->find([
+						'productId' => ODDITIES_PRODUCT_ID,
+					]);
+					if (count($odditiesReviews) > 0) {
+						echo '<div class="review-slideshow fadein">';
+						foreach ($odditiesReviews as $nIndex => $oReview) {
+							$sActiveClass = ($nIndex === 0) ? ' is-active' : '';
+							echo '<div class="review-slide' . $sActiveClass . '">';
+							echo '<blockquote class="review">';
+							echo '<p>' . $oReview->excerpt . '</p>';
+							echo '<cite>';
+							echo $oReview->author;
+							if (!empty($oReview->source)) {
+								echo ' (';
+								if (!empty($oReview->url)) {
+									echo '<a href="' . $oReview->url . '" target="_blank">' . $oReview->source . '</a>';
+								} else {
+									echo $oReview->source;
+								}
+								echo ')';
+							}
+							echo '</cite>';
+							echo '</blockquote>';
+							echo '</div>';
+						}
+						echo '</div>';
+					}
+					?>
 					<p>A dystopian vampire teenager, severed finger salad topping, disgruntled Teddy bears, and an army
 						of Percivals.
 						What do these all have in common? They are all trapped within the pages of this collection of
@@ -103,6 +126,9 @@ $nNumberOfComments = 5;
 				</div>
 			</div>
 		</div>
+		<?php if (!empty($odditiesReviews)) { ?>
+		<script type="text/javascript" src="<?php echo JS_DIR; ?>/review-slideshow.js"></script>
+		<?php } ?>
 		<div class="row alt-story-border">
 			<img src="<?php echo IMG_DIR ?>/alt-story-top.png">
 		</div>
