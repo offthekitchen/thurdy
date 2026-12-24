@@ -40,21 +40,35 @@ include_once(INCLUDE_DIR . "/Head.php");
                         </div>
                         <div class="col-xs-12 col-sm-8">
                             <blockquote class="review">
-                                <p>... I ended up reading practically the whole book the first night I opened it. It was just so weird and intriguing and I had no idea what to expect that I simply had to keep reading to find out.</p>
+                                <p>Yes, yes, yes! These are the kind of books we must foster and promote! ... Fans of Christopher Moore and Andrew Smith will find this book an instant classic! Chef’s kiss!</p>
                                 <cite>
-                                    <a href="https://thebookdragondotblog.wordpress.com/2026/03/16/mini-book-review-oddities/" target="_blank">Nikki (The Book Dragon: Indie Book Reviews and Recommendations)</a>
-                                </cite>
-                            </blockquote>
-                             <blockquote class="review">
-                                <p>Oddities was a delight ... clever and fun.</p>
-                                <cite>
-                                    <a href="https://www.amazon.com/review/RVGKRLEVWQO9M/" target="_blank">Action Junkie (Amazon)</a>
+                                    <a href="https://www.goodreads.com/review/show/9204206040"
+                                        target="_blank">Justin Alcala (Goodreads)</a>
                                 </cite>
                             </blockquote>
                             <blockquote class="review">
-                                <p>It’s The Twilight Zone in book form. Quick reads, fun and imaginative, it’s perfect book for a cold day.</p>
+                                <p>... I ended up reading practically the whole book the first night I opened it. It was
+                                    just so weird and intriguing and I had no idea what to expect that I simply had to
+                                    keep reading to find out.</p>
                                 <cite>
-                                    <a href="https://www.amazon.com/review/R275FWJD1X0LW/" target="_blank">Nicole (Amazon)</a>
+                                    <a href="https://thebookdragondotblog.wordpress.com/2026/03/16/mini-book-review-oddities/"
+                                        target="_blank">Nikki (The Book Dragon: Indie Book Reviews and
+                                        Recommendations)</a>
+                                </cite>
+                            </blockquote>
+                            <blockquote class="review">
+                                <p>Oddities was a delight ... clever and fun.</p>
+                                <cite>
+                                    <a href="https://www.amazon.com/review/RVGKRLEVWQO9M/" target="_blank">Action Junkie
+                                        (Amazon)</a>
+                                </cite>
+                            </blockquote>
+                            <blockquote class="review">
+                                <p>It’s The Twilight Zone in book form. Quick reads, fun and imaginative, it’s perfect
+                                    book for a cold day.</p>
+                                <cite>
+                                    <a href="https://www.amazon.com/review/R275FWJD1X0LW/" target="_blank">Nicole
+                                        (Amazon)</a>
                                 </cite>
                             </blockquote>
                             <blockquote class="review">
